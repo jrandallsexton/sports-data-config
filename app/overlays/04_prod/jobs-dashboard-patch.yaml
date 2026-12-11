@@ -9,4 +9,4 @@ spec:
     spec:
       containers:
       - name: jobs-dashboard
-        image: sportdeets.azurecr.io/sportsdatajobsdashboard:7843
+        image: sportdeets.azurecr.io/sportsdatajobsdashboard:7851
