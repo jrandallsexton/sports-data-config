@@ -9,7 +9,7 @@ spec:
     spec:
       containers:
       - name: notification
-        image: sportdeets.azurecr.io/sportsdatanotification:7856
+        image: sportdeets.azurecr.io/sportsdatanotification:7865
         env:
         - name: APPCONFIG_LABEL
           value: "Prod"
